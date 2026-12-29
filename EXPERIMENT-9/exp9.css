@@ -1,0 +1,56 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.container {
+    border: 2px solid black;
+    padding: 20px;
+    width: 75%;
+    margin: 30px auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 15px;
+}
+
+.product {
+    padding: 15px;
+    box-shadow: 0 2px 8px lightgray;
+    border-radius: 10px;
+}
+
+.image {
+    background-color: lightgray;
+    height: 90px;
+    margin: 5px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: gray;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.product p {
+    color: gray;
+    font-size: 14px;
+}
+
+footer {
+    font-size: 12px;
+}
+
+/* For mobile screens */
+@media (max-width: 600px) {
+    .products {
+        grid-template-columns: auto;
+    }
+}
